@@ -1,35 +1,99 @@
 
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Student Project Hub | Ideas & Mentorship</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary SEO -->
+    <title>ProjHub - Student Project Hub | 120+ Project Ideas with Roadmaps</title>
+
+    <meta
+      name="description"
+      content="ProjHub is a Student Project Hub with 120+ curated project ideas across Web Development, AI/ML, Mobile Apps, Cybersecurity, Cloud/DevOps, IoT, Data Science, and Blockchain. Includes roadmaps, tech stacks, and learning outcomes."
+    />
+
+    <meta
+      name="keywords"
+      content="ProjHub, Student Project Hub, project ideas for students, final year project ideas, mini projects, hackathon projects, web development projects, AI ML projects, cybersecurity projects, mobile app projects, cloud devops projects, blockchain projects"
+    />
+
+    <meta name="author" content="ProjHub" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://projecthub-students.vercel.app/" />
+
+    <!-- Open Graph (LinkedIn / WhatsApp) -->
+    <meta property="og:title" content="ProjHub - Student Project Hub" />
+    <meta
+      property="og:description"
+      content="Discover 120+ project ideas with roadmaps, tech stacks, and learning outcomes. Web Dev, AI/ML, Cybersecurity, Mobile, Cloud, IoT, Blockchain & more."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://projecthub-students.vercel.app/" />
+    <meta property="og:image" content="https://projecthub-students.vercel.app/og-image.png" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ProjHub - Student Project Hub" />
+    <meta
+      name="twitter:description"
+      content="120+ curated project ideas for students with roadmaps and tech stacks."
+    />
+    <meta name="twitter:image" content="https://projecthub-students.vercel.app/og-image.png" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/favicon.png" />
+
+    <!-- JSON-LD Schema (Boost SEO) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "ProjHub - Student Project Hub",
+        "url": "https://projecthub-students.vercel.app/",
+        "description": "ProjHub is a Student Project Hub with 120+ curated project ideas across Web Development, AI/ML, Cybersecurity, Mobile, Cloud/DevOps, IoT, Data Science, and Blockchain.",
+        "publisher": {
+          "@type": "Organization",
+          "name": "ProjHub"
+        }
+      }
+    </script>
+
+    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
     <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            scroll-behavior: smooth;
-        }
+      body {
+        font-family: 'Inter', sans-serif;
+        scroll-behavior: smooth;
+      }
     </style>
-<script type="importmap">
-{
-  "imports": {
-    "react": "https://esm.sh/react@^19.2.3",
-    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
-    "react/": "https://esm.sh/react@^19.2.3/",
-    "react-router-dom": "https://esm.sh/react-router-dom@^7.11.0",
-    "lucide-react": "https://esm.sh/lucide-react@^0.562.0"
-  }
-}
-</script>
-<link rel="stylesheet" href="/index.css">
-</head>
-<body class="bg-gray-50 text-gray-900">
+
+    <!-- Import Map -->
+    <script type="importmap">
+    {
+      "imports": {
+        "react": "https://esm.sh/react@^19.2.3",
+        "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+        "react/": "https://esm.sh/react@^19.2.3/",
+        "react-router-dom": "https://esm.sh/react-router-dom@^7.11.0",
+        "lucide-react": "https://esm.sh/lucide-react@^0.562.0"
+      }
+    }
+    </script>
+    
+    <link rel="stylesheet" href="/index.css">
+  </head>
+
+  <body class="bg-gray-50 text-gray-900">
     <div id="root"></div>
-<script type="module" src="/index.tsx"></script>
-</body>
+    <script type="module" src="/index.tsx"></script>
+  </body>
 </html>
